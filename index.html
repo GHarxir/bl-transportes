@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B&L TRANSPORTES - Rancagua y Alrededores</title>
+    <meta name="description" content="Transporte confiable y profesional en Rancagua y alrededores. Ofrecemos servicios de transporte personal, ejecutivo, traslados al aeropuerto y más.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%232C5AA0'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='white' font-size='8' font-family='Arial'%3EB%26L%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">
+                <div class="logo-icon">B&L</div>
+            </div>
+            <div class="nav-menu">
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+                    </svg>
+                    <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-tagline">Transporte confiable y profesional</p>
+                <h1 class="hero-title">B&L TRANSPORTES</h1>
+                <p class="hero-subtitle">Rancagua y Alrededores</p>
+                <p class="hero-description">
+                    Ofrecemos servicios de transporte personal con vehículos modernos y conductores profesionales. 
+                    Disponemos de diferentes modalidades para satisfacer todas sus necesidades.
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=56982167483&text=Hola, estoy interesado en sus servicios de transporte. ¿Podrían darme más información?" 
+                   class="hero-cta" target="_blank">
+                    Contactar por WhatsApp
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M7 7h10v10"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="section-subtitle">Ofrecemos una amplia gama de servicios de transporte adaptados a sus necesidades</p>
+            
+            <div class="services-grid">
+                <!-- Transporte Personal -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18.4 10.2c-.6-.3-1.3-.5-2-.5s-1.4.2-2 .5L8.5 11.1C7.7 11.3 7 12.1 7 13v3c0 .6.4 1 1 1h2m-3-4V9c0-.6.4-1 1-1h4c.6 0 1 .4 1 1v4m-5 5v-3c0-.6.4-1 1-1h4c.6 0 1 .4 1 1v3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Transporte Personal</h3>
+                    <p class="service-description">
+                        Ideal para trayectos dentro de Rancagua y alrededores. Servicio puntual y confiable para sus necesidades diarias.
+                    </p>
+                    <button class="service-cta" onclick="openWhatsApp('personal')">
+                        Solicitar Servicio
+                    </button>
+                </div>
+
+                <!-- Transporte Ejecutivo -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Transporte Ejecutivo</h3>
+                    <p class="service-description">
+                        Servicio premium para ejecutivos y empresarios. Vehículos de alta gama con máxima comodidad y discreción.
+                    </p>
+                    <button class="service-cta" onclick="openWhatsApp('ejecutivo')">
+                        Solicitar Servicio
+                    </button>
+                </div>
+
+                <!-- Traslados al Aeropuerto -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 21l22-9-22-9 11 7v10z"/>
+                            <path d="M2 21l11-7"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Traslados al Aeropuerto</h3>
+                    <p class="service-description">
+                        Servicio especializado para vuelos nacionales e internacionales. Puntualidad garantizada para su viaje.
+                    </p>
+                    <button class="service-cta" onclick="openWhatsApp('aeropuerto')">
+                        Solicitar Servicio
+                    </button>
+                </div>
+
+                <!-- Servicios por Hora -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m7.08 7.08l4.24 4.24M1 12h6m6 0h6M4.22 19.78l4.24-4.24m7.08-7.08l4.24-4.24"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Servicios por Hora</h3>
+                    <p class="service-description">
+                        Flexibilidad total para su agenda. Perfecto para reuniones, citas médicas o eventos durante el día.
+                    </p>
+                    <button class="service-cta" onclick="openWhatsApp('porhora')">
+                        Solicitar Servicio
+                    </button>
+                </div>
+
+                <!-- Transporte de Equipaje -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Transporte de Equipaje</h3>
+                    <p class="service-description">
+                        Servicio especializado para el traslado de equipaje y bultos grandes de forma segura y confiable.
+                    </p>
+                    <button class="service-cta" onclick="openWhatsApp('equipaje')">
+                        Solicitar Servicio
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Ubicación</h3>
+                        <p>Rancagua y Alrededores, Chile</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/56982167483" target="_blank">+56 9 8216 7483</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">B&L</div>
+                    <span>TRANSPORTES</span>
+                </div>
+                <p class="footer-text">Transporte confiable y profesional en Rancagua y alrededores</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sync.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

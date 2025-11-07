@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración - B&L TRANSPORTES</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin-styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%232C5AA0'/%3E%3Ctext x='12' y='16' text-anchor='middle' fill='white' font-size='8' font-family='Arial'%3EB%26L%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Header de Administración -->
+    <header class="admin-header">
+        <div class="admin-nav">
+            <div class="admin-logo">
+                <div class="logo-icon">B&L</div>
+                <span>Panel de Administración</span>
+            </div>
+            <div class="admin-actions">
+                <button class="btn-preview" onclick="previewChanges()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    Vista Previa
+                </button>
+                <button class="btn-save" onclick="saveAllChanges()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+                        <polyline points="17,21 17,13 7,13 7,21"/>
+                        <polyline points="7,3 7,8 15,8"/>
+                    </svg>
+                    Guardar Cambios
+                </button>
+                <a href="index.html" class="btn-back" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Ver Página Principal
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="admin-main">
+        <div class="container">
+            <div class="admin-grid">
+                <!-- Panel de Configuración General -->
+                <section class="admin-panel">
+                    <div class="panel-header">
+                        <h2>Configuración General</h2>
+                        <p>Modifica la información principal de tu empresa</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="companyName">Nombre de la Empresa</label>
+                        <input type="text" id="companyName" placeholder="B&L TRANSPORTES" value="B&L TRANSPORTES">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="tagline">Tagline</label>
+                        <input type="text" id="tagline" placeholder="Transporte confiable y profesional" value="Transporte confiable y profesional">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Ubicación</label>
+                        <input type="text" id="location" placeholder="Rancagua y Alrededores" value="Rancagua y Alrededores">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Descripción Principal</label>
+                        <textarea id="description" rows="4" placeholder="Ofrecemos servicios de transporte personal con vehículos modernos y conductores profesionales...">Ofrecemos servicios de transporte personal con vehículos modernos y conductores profesionales. Disponemos de diferentes modalidades para satisfacer todas sus necesidades.</textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="whatsappNumber">Número de WhatsApp</label>
+                        <input type="text" id="whatsappNumber" placeholder="56982167483" value="56982167483">
+                        <small>Formato: Código de país + número (sin espacios ni símbolos)</small>
+                    </div>
+                </section>
+
+                <!-- Panel de Servicios -->
+                <section class="admin-panel">
+                    <div class="panel-header">
+                        <h2>Gestión de Servicios</h2>
+                        <p>Modifica los servicios que ofreces a tus clientes</p>
+                    </div>
+                    
+                    <!-- Servicio 1 -->
+                    <div class="service-editor">
+                        <h3>Servicio 1</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service1Title">Título</label>
+                                <input type="text" id="service1Title" value="Transporte Personal">
+                            </div>
+                            <div class="form-group">
+                                <label for="service1Icon">Ícono (SVG)</label>
+                                <input type="text" id="service1Icon" value="car" placeholder="car, plane, clock, suitcase">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service1Description">Descripción</label>
+                            <textarea id="service1Description" rows="3">Ideal para trayectos dentro de Rancagua y alrededores. Servicio puntual y confiable para sus necesidades diarias.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="service1Message">Mensaje de WhatsApp</label>
+                            <textarea id="service1Message" rows="2">Hola, estoy interesado en transporte personal desde Rancagua. ¿Podrían darme más información?</textarea>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <!-- Servicio 2 -->
+                    <div class="service-editor">
+                        <h3>Servicio 2</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service2Title">Título</label>
+                                <input type="text" id="service2Title" value="Transporte Ejecutivo">
+                            </div>
+                            <div class="form-group">
+                                <label for="service2Icon">Ícono (SVG)</label>
+                                <input type="text" id="service2Icon" value="building">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service2Description">Descripción</label>
+                            <textarea id="service2Description" rows="3">Servicio premium para ejecutivos y empresarios. Vehículos de alta gama con máxima comodidad y discreción.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="service2Message">Mensaje de WhatsApp</label>
+                            <textarea id="service2Message" rows="2">Hola, quisiera cotizar un servicio de transporte ejecutivo. ¿Podrían darme más detalles sobre sus vehículos y tarifas?</textarea>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <!-- Servicio 3 -->
+                    <div class="service-editor">
+                        <h3>Servicio 3</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service3Title">Título</label>
+                                <input type="text" id="service3Title" value="Traslados al Aeropuerto">
+                            </div>
+                            <div class="form-group">
+                                <label for="service3Icon">Ícono (SVG)</label>
+                                <input type="text" id="service3Icon" value="plane">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service3Description">Descripción</label>
+                            <textarea id="service3Description" rows="3">Servicio especializado para vuelos nacionales e internacionales. Puntualidad garantizada para su viaje.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="service3Message">Mensaje de WhatsApp</label>
+                            <textarea id="service3Message" rows="2">Hola, necesito coordinar un traslado al aeropuerto. ¿Cuáles son sus tarifas y disponibilidad?</textarea>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <!-- Servicio 4 -->
+                    <div class="service-editor">
+                        <h3>Servicio 4</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service4Title">Título</label>
+                                <input type="text" id="service4Title" value="Servicios por Hora">
+                            </div>
+                            <div class="form-group">
+                                <label for="service4Icon">Ícono (SVG)</label>
+                                <input type="text" id="service4Icon" value="clock">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service4Description">Descripción</label>
+                            <textarea id="service4Description" rows="3">Flexibilidad total para su agenda. Perfecto para reuniones, citas médicas o eventos durante el día.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="service4Message">Mensaje de WhatsApp</label>
+                            <textarea id="service4Message" rows="2">Hola, me interesa el servicio de transporte por hora. ¿Podrían explicarme cómo funciona y cuáles son las tarifas?</textarea>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <!-- Servicio 5 -->
+                    <div class="service-editor">
+                        <h3>Servicio 5</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service5Title">Título</label>
+                                <input type="text" id="service5Title" value="Transporte de Equipaje">
+                            </div>
+                            <div class="form-group">
+                                <label for="service5Icon">Ícono (SVG)</label>
+                                <input type="text" id="service5Icon" value="suitcase">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service5Description">Descripción</label>
+                            <textarea id="service5Description" rows="3">Servicio especializado para el traslado de equipaje y bultos grandes de forma segura y confiable.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="service5Message">Mensaje de WhatsApp</label>
+                            <textarea id="service5Message" rows="2">Hola, necesito información sobre el servicio de transporte de equipaje. ¿Qué vehículos utilizan para este servicio?</textarea>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Panel de Acciones -->
+                <section class="admin-panel">
+                    <div class="panel-header">
+                        <h2>Acciones</h2>
+                        <p>Gestiona los datos y la configuración del sitio</p>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button class="btn-action btn-export" onclick="exportData()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7,10 12,15 17,10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            Exportar Configuración
+                        </button>
+                        
+                        <button class="btn-action btn-import" onclick="importData()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17,8 12,3 7,8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                            Importar Configuración
+                        </button>
+                        
+                        <button class="btn-action btn-reset" onclick="resetToDefaults()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="1,4 1,10 7,10"/>
+                                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+                            </svg>
+                            Restablecer Valores
+                        </button>
+                        
+                        <button class="btn-action btn-clear" onclick="clearAllData()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="3,6 5,6 21,6"/>
+                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                                <line x1="10" y1="11" x2="10" y2="17"/>
+                                <line x1="14" y1="11" x2="14" y2="17"/>
+                            </svg>
+                            Limpiar Datos
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de Vista Previa -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Vista Previa de Cambios</h3>
+                <button class="modal-close" onclick="closePreview()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Los cambios se aplicarán automáticamente en la página principal.</p>
+                <div class="preview-info">
+                    <h4>Cambios Pendientes:</h4>
+                    <ul id="changesList">
+                        <!-- Lista de cambios se llenará dinámicamente -->
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closePreview()">Cerrar</button>
+                <button class="btn btn-primary" onclick="applyAndClosePreview()">Aplicar Cambios</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast de Notificaciones -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✓</span>
+            <span class="toast-message"></span>
+        </div>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
